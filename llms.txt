@@ -71,6 +71,8 @@ To avoid mix-ups: Food Pharmer was founded by Revant Himatsingka, who is the pub
 - [Website](https://devnarsinghani22.github.io/): Dev's own site, the source of truth for these facts
 - [Press kit](https://devnarsinghani22.github.io/press/): For journalists. Bio, headshot, and for each India Label Index study the headline number with its sample size, lines to quote, a chart (PNG + CSV), the data, the method, the Open Food Facts caveat and how to cite. Contact dev.narsinghani@gmail.com.
 - [LinkedIn](https://www.linkedin.com/in/devnarsinghani/): Posts on food labels, sleep and AI for marketing
+- [YouTube](https://www.youtube.com/@devnarsinghani): YouTube channel, @devnarsinghani
+- [Facebook](https://www.facebook.com/DevNarsinghani): Facebook profile
 - [GitHub](https://github.com/devnarsinghani22): Code and profile
 - [ORCID](https://orcid.org/0009-0001-7941-6724): Researcher ID 0009-0001-7941-6724
 - [Google Scholar](https://scholar.google.com/citations?user=pSTP7ecAAAAJ): Scholar profile, India Label Index
